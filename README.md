@@ -7,3 +7,7 @@ License: GPL-3.0 unless otherwise stated in the subfolder.
 ## [SBS-Slow_Italian_Fast_Learning-feed](https://github.com/swifterslb/var-projects/tree/main/SBS-Slow_Italian_Fast_Learning-feed)
 
 An improved RSS feed of [SBS's Slow Italian, Fast Learning podcast](https://www.sbs.com.au/language/italian/en/podcast/slow-italian-fast-learning). Each item provides the audio AND transcript of one episode.
+
+## [Gmail-hotkeys-for-Outlook-Classic](https://github.com/swifterslb/var-projects/tree/main/AHK-script/Gmail-hotkeys-for-Outlook-Classic)
+
+An AHK 2.0 script that brings Gmail-style keyboard shortcuts to Microsoft 365 Outlook Classic.
