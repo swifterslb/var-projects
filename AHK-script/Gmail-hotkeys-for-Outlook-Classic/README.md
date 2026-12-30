@@ -11,7 +11,7 @@ Bring [Gmail-style keyboard shortcuts](https://support.google.com/mail/answer/65
 ## Installation
 
 1. Install [AutoHotkey v2.0](https://www.autohotkey.com/).
-2. Save the script file: open `Gmail-hotkeys-for-Outlook-Classic.ahk` in this repo, click Raw and save it to your computer.
+2. Save the script file: open [`Gmail-hotkeys-for-Outlook-Classic.ahk`](https://github.com/swifterslb/var-projects/blob/main/AHK-script/Gmail-hotkeys-for-Outlook-Classic/Gmail-hotkeys-for-Outlook-Classic.ahk) in this repo, click the download button to save it to your computer.
 3. Double-click the `.ahk` file to run it.
 4. Switch to Outlook Classic and start using the shortcuts.
 
