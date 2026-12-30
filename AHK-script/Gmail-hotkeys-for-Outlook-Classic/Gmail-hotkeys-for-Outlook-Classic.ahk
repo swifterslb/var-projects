@@ -3,7 +3,7 @@
 
 ; ============================================================
 ; Gmail Keyboard Shortcuts for Outlook Classic
-; Version: 1.0
+; Version: 1.1
 ; Author: Bin Liu
 ; License: GPL-3.0
 ; Created: 2026-12-30
@@ -483,15 +483,8 @@ MoveSelection(direction, extend := false) {
 
 #HotIf IsReadingContext()
 
-; SEARCH
-^f::Send "{F4}"
-
 ; ARCHIVE
 e::Send "{Backspace}"
-
-; EXPAND / COLLAPSE
-`;::Send "{Right}"
-+`;::Send "{Left}"
 
 ; REPLY / FORWARD
 r::Send "^r"
@@ -502,7 +495,6 @@ f::Send "^f"
 +3::Send "^d"                  ; Delete
 +i::Send "^q"                  ; Mark read
 +u::Send "^u"                  ; Mark unread
-s::Send "{Insert}"             ; Star / flag
 v::Send "^+v"                  ; Move message
 z::Send "^z"                   ; Undo
 
@@ -538,12 +530,17 @@ k::MoveSelection("up")
 +k::MoveSelection("up", true)
 o::Send "^o"
 
-; SELECTION
-x::Send "^{Space}"
+; MESSSAGE OPERATION
+s::Send "{Insert}"             ; Star / flag
+x::Send "^{Space}"             ; Selection
 
 ; SEARCH / MENUS
 /::Send "^e"
 .::Send "+{F10}"
+
+; EXPAND / COLLAPSE
+`;::Send "{Right}"
++`;::Send "{Left}"
 
 ; ============================================================
 ; READING WINDOW SHORTCUTS
@@ -551,16 +548,18 @@ x::Send "^{Space}"
 
 #HotIf IsReadInspector()
 
-u::Send "{Esc}"
+u::Send "{Esc}"                ; Close current window
+s::Send "^+g"                  ; Custom flag
+
 
 ; ============================================================
-; CTRL+W = ESCAPE
 ; READING + COMPOSITION WINDOWS
 ; ============================================================
 
 #HotIf IsInspectorWindow()
 
-^w::Send "{Esc}"
+^f::Send "{F4}"                ; Find and replace
+^w::Send "{Esc}"               ; Close current window
 
 ; ============================================================
 ; END
